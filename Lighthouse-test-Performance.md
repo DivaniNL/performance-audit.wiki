@@ -80,3 +80,13 @@ Oplossing: tinypng en bij webp zijn ze automatisch al wat kleiner
 
 
 
+## Desktop test
+
+
+Ook heb ik op desktop getest
+
+
+![Screenshot (321)](https://github.com/user-attachments/assets/a42347ee-5214-42c5-a778-8773c5add00e)
+![Screenshot (322)](https://github.com/user-attachments/assets/9f310401-8615-4767-9590-74ccffb7c64b)
+
+![Screenshot (323)](https://github.com/user-attachments/assets/120f10de-e182-487e-aaf2-ec2abd5fbc4b)
