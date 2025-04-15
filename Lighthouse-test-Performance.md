@@ -7,6 +7,7 @@ Allereerst heb ik de test op mobiel gedaan. Hieronder het resultaat
 ![Screenshot (320)](https://github.com/user-attachments/assets/b0b3f419-6b6e-4fb4-beae-391e9f1fcd86)
 
 
+## Slechte punten 
 Hieronder een lijst van de problemen:
 **Grote LCP** van 22,910 ms
 Oplossing: Op deze site komt dat omdat de hero een slideshow is. Je kan de eerste slide zonder JS al tonen en dat die image niet lazy loaded is.
