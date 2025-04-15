@@ -49,3 +49,33 @@ Oplossing: tinypng en bij webp zijn ze automatisch al wat kleiner
 
 
 
+
+## Goede punten
+
+
+**Minify CSS**
+
+**Enable text compression**
+
+**Preconnect to required origins**
+
+**initial server resopinse time was short**
+
+**Avoid multiple page redirects**
+
+**Use HTTP/2**
+
+**Use video formats for animated content**
+
+**Users eddicient cache policy on stattic assets.**
+
+**LCP was not lazy loaded**
+
+**Uses passive listeners to improve scolling performance**
+
+**avoids document.write**
+
+**has a meta name viewport**
+
+
+
