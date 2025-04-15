@@ -11,7 +11,9 @@ Hieronder een lijst van de problemen:
 **Grote LCP** van 22,910 ms
 Oplossing: Op deze site komt dat omdat de hero een slideshow is. Je kan de eerste slide zonder JS al tonen en dat die image niet lazy loaded is.
 
-** hoge Minimize main-thread work ** van 4,7s
+**hoge Minimize main-thread work** 
+
+van 4,7s
 Oplossing: JS Code minifyen en splitten
 
 **Eliminate render-blocking resources** hiermee kunnen 5,030ms bespaard worden 
@@ -21,29 +23,29 @@ Voor deze slideshow is waarschijnlijk async beter, aangezien ik niet zeker weet 
 ![async-vs-defer-growingwiththeweb](https://github.com/user-attachments/assets/84a037a2-d21a-4e2c-9c28-082a28960dfa)
 
 
-** Avoid an excessive DOM size ** de dom bevat 848 elementen.
+**Avoid an excessive DOM size** de dom bevat 848 elementen.
 Oplossing: Dit is gewoon het probleem als je elementor gebruikt, maar probeer het aantal boxen te limiteren en probeer custom boxes te maken met flex of grid zodat niet nog meer sections/divs nodig zijn
 
 
-** Reduce JavaScript execution time ** het duurt 2.1 seconden om alle JavaScript uit te voeren
+**Reduce JavaScript execution time** het duurt 2.1 seconden om alle JavaScript uit te voeren
 Oplossing: defer attribuut en/of code splitting
 
-** Reduce unused CSS ** 543 KB kan bespaard worden
+**Reduce unused CSS** 543 KB kan bespaard worden
 Oplossing: ga na of CSS voor bepaalde elementen nog nodig zijn
 
-** Reduce unused JavaScript ** 889 KB kan bespaard worden
+**Reduce unused JavaScript** 889 KB kan bespaard worden
 ga na of JS voor bepaalde functies / files nog nodig zijn
 
-** Serve images in next-gen formats **  
+**Serve images in next-gen formats**  
 Oplossing: Afbeeldingen moeten geupload worden als WEBP
 
 
-** Properly size images ** 245 KB kan bespaard worden.
+**Properly size images** 245 KB kan bespaard worden.
 oplossing: gebruik srcset
 
 Oplossing: tinypng en bij webp zijn ze automatisch al wat kleiner
 
-** Efficiently encode images ** 133 KB besparen
+**Efficiently encode images** 133 KB besparen
 
 
 
